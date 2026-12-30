@@ -1,0 +1,98 @@
+Camera Collector package validation — PASS
+Errors: 0; Warnings: 0
+Checks passed: 92; failed: 0
+
+PASS  required deliverables present — 30 checked
+PASS  N/A deliverable files absent — 5 N/A
+PASS  10 sample scene JSON files present — 10
+PASS  reuse-register has 25 rows — 25
+PASS  reuse decisions use allowed labels
+PASS  reuse rows have required fields — []
+PASS  reuse decision mix 16 NEW / 8 REUSE / 1 CONFIGURE — {'CONFIGURE': 1, 'REUSE': 8, 'NEW': 16}
+PASS  NEW reuse rows include rationale — []
+PASS  asset-register has 23 contract columns
+PASS  asset-register has 203 unique rows (201 generated + 2 fonts) — 203
+PASS  asset-register core fields non-empty — []
+PASS  3D mesh rows include mesh/rig/LOD/collision/materials — []
+PASS  2 OFL font rows in asset register — ['AST-FONT-001', 'AST-FONT-002']
+PASS  all generated asset rows have prompts
+PASS  fonts are source-only prompts N/A
+PASS  2D asset rows include slicing/atlas and sorting fields — []
+PASS  asset family Environment layer count = 20 — 20
+PASS  asset family Character mesh count = 5 — 5
+PASS  asset family Character portrait count = 5 — 5
+PASS  asset family World object count = 22 — 22
+PASS  asset family UI panel count = 8 — 8
+PASS  asset family UI button state count = 27 — 27
+PASS  asset family UI icon count = 26 — 26
+PASS  asset family HUD element count = 10 — 10
+PASS  asset family Map asset count = 15 — 15
+PASS  asset family Album print count = 16 — 16
+PASS  asset family VFX sprite sheet count = 12 — 12
+PASS  asset family Store / launch asset count = 10 — 10
+PASS  camera component assets = 25
+PASS  generated visual/store/FX assets = 201 — 201
+PASS  asset-engine coverage PASS statement
+PASS  asset-engine summary total generated = 363
+PASS  asset-engine summary source-only = 176
+PASS  asset-engine Missing = 0
+PASS  asset-engine Prompt failures = 0
+PASS  asset-engine visual/store/FX prompt rows = 201 — 201
+PASS  asset-engine SFX variant prompt rows = 148 — 148
+PASS  asset-engine MUS file prompt rows = 14 — 14
+PASS  source-only font rows = 2 — 2
+PASS  source-only authored ANM rows = 166 — 166
+PASS  source-only haptic rows = 8 — 8
+PASS  prompt rows sum to 363
+PASS  no TEMP-ASSET final prompt rows
+PASS  every UI-component prompt repeats the 2.5D soft-depth UI style anchor — []
+PASS  every SFX prompt row states length, mix target, loudness/peak and avoid list — []
+PASS  every MUS prompt row states BPM, mix group, loudness/peak and avoid list — []
+PASS  all 178 ANM IDs listed in animation-audio.md — []
+PASS  ANM total 178 unique
+PASS  all 76 SFX bases listed in animation-audio.md — []
+PASS  all 14 MUS file/stem IDs listed in animation-audio.md — []
+PASS  all 8 HAP IDs listed in animation-audio.md
+PASS  scene validator: 10/10 sample scenes PASS — 10/10
+PASS  scene validator negative fixtures rejected — []
+PASS  sample story scenes reference 24 distinct STB beats — 24
+PASS  narrative delivery table has 40 STB rows — 40
+PASS  STB-001..STB-040 all present once — 40 rows
+PASS  every beat has exactly 2 lines and Skippable=Yes — []
+PASS  every beat line is <=72 characters — []
+PASS  cast table has CH-01..CH-05 — 5
+PASS  two equal endings and choice IDs present
+PASS  requirements.md has 30 REQ rows — 30
+PASS  assumptions.md has 31 ASM rows — 31
+PASS  decision-log.md has 26 DEC rows — 26
+PASS  open-questions.md has 14 OQ rows — 14
+PASS  risk-register.md has 18 RSK rows — 18
+PASS  policy-register.md has 12 POL rows — 12
+PASS  every POL row has URL, checked date, next review
+PASS  ethics-audit.md has 56 ETH rows — 56
+PASS  ethics audit covers EQ-01..EQ-21 — 21
+PASS  all 56 ETH rows are PASS at design
+PASS  reward-map.md has 32 DM rows — 32
+PASS  screens-and-ui.md specifies 28 screens — 28
+PASS  traceability.csv has 136 rows (30 requirement + 106 test) — 136
+PASS  every test appears in traceability.csv — 0
+PASS  every requirement has >=1 linked test — []
+PASS  id-registry contains required key IDs — []
+PASS  spec_tests: 30 requirements, 106 test cases — 30/106
+PASS  test IDs are unique
+PASS  every TC ID appears in test-notes.md — []
+PASS  test-notes contains: HOLD — awaiting prototype test results
+PASS  test-notes contains: TEMP-ASSET-001
+PASS  test-notes contains: TEMP-ASSET-014
+PASS  test-notes contains: Regression smoke list
+PASS  test-notes contains: Device, environment and evidence matrix
+PASS  deliverable manifest has N/A reasons and DEL-031
+PASS  all 31 manifest rows are Written or N/A — reason — 31
+PASS  economy_sim_result.json exists
+PASS  economy simulator result PASS and all checks true — {'max_earn_equals_sinks': True, 'no_negative_balances': True, 'story_completion_100pct': True, 'zero_blocked_story_runs': True, 'collector_buys_catalog': True, 'collector_ends_at_zero': True, 'saver_spends_zero': True, 'saver_guaranteed_min': True}
+PASS  economy simulator 10,000 runs x 3 cohorts
+PASS  economy totals 480 earned / 480 sinks
+PASS  economy cohorts: 0 negative, 0 blocked, 100% story completion
+PASS  host rule model and asset specs present
+
+Note: these are host-side design-data/tooling checks, not Unity runtime, device, accessibility or playtest evidence. Gate 4 and Gate 6 remain HOLD.

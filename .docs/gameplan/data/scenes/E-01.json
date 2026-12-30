@@ -1,0 +1,203 @@
+{
+  "schema": "exposure-scene/1",
+  "id": "E-01",
+  "quarter": "Q1",
+  "title": "The Street That Wasn't",
+  "tier": "Tutorial",
+  "type": "story",
+  "environment": "ENV-Q1",
+  "unlock_after": null,
+  "playable_seconds": [
+    900,
+    1200
+  ],
+  "brief": "Repair the Field Camera, reveal the bakery doorway and seal your first Exposure.",
+  "fixations": [
+    {
+      "id": "FIX-E01-1",
+      "name": "The Missing Bakery Door",
+      "layer": "TIME",
+      "pair": null,
+      "condition": "low_light",
+      "min_clarity": 2,
+      "window_s": 1.5,
+      "focus": [
+        11.5,
+        2.2
+      ],
+      "spot": [
+        8.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.28,
+          "dy": 0.14
+        },
+        {
+          "dx": 0.28,
+          "dy": 0.14
+        }
+      ],
+      "recoil_id": "RC-E01-1",
+      "recoil": "The modern 'closed' shutter stencil becomes a flour-dusted bakery door.",
+      "resolves": "The bakery doorway becomes solid; Nico can cross the lane threshold.",
+      "solution": {
+        "frame": "FRM-01",
+        "lenses": [
+          "LNS-TIME"
+        ],
+        "shutter": "SHT-LEAF",
+        "film": "FILM-SILVER",
+        "filter": "FLT-NEUTRAL",
+        "spot": [
+          8.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-E01-2",
+      "name": "The Morning Window",
+      "layer": "TIME",
+      "pair": null,
+      "condition": "low_light",
+      "min_clarity": 2,
+      "window_s": 1.2,
+      "focus": [
+        6.0,
+        2.5
+      ],
+      "spot": [
+        4.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.26,
+          "dy": 0.1
+        },
+        {
+          "dx": 0.0,
+          "dy": -0.16
+        },
+        {
+          "dx": 0.26,
+          "dy": 0.1
+        }
+      ],
+      "recoil_id": "RC-E01-2",
+      "recoil": "A blank shop window gains hand-painted loaf silhouettes and a warm interior light.",
+      "resolves": "A plank bridge unfolds from the window ledge to the opposite pavement.",
+      "solution": {
+        "frame": "FRM-01",
+        "lenses": [
+          "LNS-TIME"
+        ],
+        "shutter": "SHT-LEAF",
+        "film": "FILM-SILVER",
+        "filter": "FLT-NEUTRAL",
+        "spot": [
+          4.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-E01-3",
+      "name": "The Painted Street Sign",
+      "layer": "TIME",
+      "pair": null,
+      "condition": "reflection",
+      "min_clarity": 2,
+      "window_s": 1.0,
+      "focus": [
+        15.5,
+        1.5
+      ],
+      "spot": [
+        12.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.3,
+          "dy": 0.05
+        },
+        {
+          "dx": 0.3,
+          "dy": 0.05
+        }
+      ],
+      "recoil_id": "RC-E01-3",
+      "recoil": "A wet-pavement reflection reveals the old 'Lantern Row' hand-lettered sign; the modern parking sign fades.",
+      "resolves": "The lane's old name is readable and the Exposure Plate wakes at the end of the street.",
+      "solution": {
+        "frame": "FRM-01",
+        "lenses": [
+          "LNS-TIME"
+        ],
+        "shutter": "SHT-LEAF",
+        "film": "FILM-SILVER",
+        "filter": "FLT-NEUTRAL",
+        "spot": [
+          12.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "echo_print": {
+    "id": "ECH-E01-1",
+    "name": "Chalk Bread List",
+    "layer": "TIME",
+    "pair": null,
+    "condition": "low_light",
+    "min_clarity": 2,
+    "window_s": 1.0,
+    "focus": [
+      2.0,
+      3.2
+    ],
+    "spot": [
+      1.0,
+      0.0
+    ],
+    "tags": [
+      {
+        "dx": -0.24,
+        "dy": 0.1
+      },
+      {
+        "dx": 0.24,
+        "dy": 0.1
+      }
+    ],
+    "reward": 6,
+    "solution": {
+      "frame": "FRM-01",
+      "lenses": [
+        "LNS-TIME"
+      ],
+      "shutter": "SHT-LEAF",
+      "film": "FILM-SILVER",
+      "filter": "FLT-NEUTRAL",
+      "spot": [
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "hints": {
+    "read": "The bakery doorway is a Time Fixation. The Field Camera already carries the Time lens.",
+    "focus": "Stand on the chalk mark, frame both tags and release inside the 1.5 s window.",
+    "plan": "Use Field 4x5 + Time + Leaf + Silver + Neutral at the doorway, window and wet sign reflection."
+  },
+  "story_beats": [
+    "STB-001",
+    "STB-002",
+    "STB-003"
+  ],
+  "music": "MUS-002",
+  "ambient_sfx": "SFX-AMB-001"
+}

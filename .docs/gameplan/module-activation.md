@@ -1,0 +1,40 @@
+# Module Activation Report — Camera Collector: The World Through Another Lens
+
+- Preset: **Standard** (`ASM-001`, `DEC-001`)
+- Classification summary: mystery adventure / exploration / camera crafting; level session by Quarter; 4 Quarters + 12 story Exposures + 4 Echo Studies; **2.5D**; fixed side-view perspective; hybrid modular 3D meshes + painted layers + 2.5D-look UI; layered complexity; Windows/Steam + Deck target; premium one-time purchase.
+- Experience Hypothesis: see `profile.md` (falsifiable 5-player prototype test with explicit thresholds).
+- Active module count: **18** · Not applicable: **5** · Blocked: **0**.
+
+Status definitions: `ACTIVE`, `OPTIONAL`, `NOT APPLICABLE`, `BLOCKED`.
+
+| Module | Status | Reason | Inputs / dependencies | Deliverables | Validation |
+|---|---|---|---|---|---|
+| Game understanding and profile | ACTIVE | Core; all presets. | User brief; always-loaded references. | `profile.md` | Gate 1 review; falsifiable hypothesis. |
+| Mechanics and interaction | ACTIVE | Core; camera crafting, exploration, viewfinder capture, Recoil. | Profile; game-feel reference; scene data. | `mechanics.md` | Mechanics checklist; host replay of 10 sample scenes. |
+| UI and screens | ACTIVE | Core; 28 screens/overlays, 2.5D-look UI tokens, bench and Album. | Mechanics; art; animation/audio; a11y. | `screens-and-ui.md` | UI checklist; every screen has ID, layout, states, actions, back, edge cases. |
+| Player experience | ACTIVE | Core always-loaded lens; needs, loops and Psych Rationale. | Profile; player-experience reference. | Sections in `profile.md`, `mechanics.md`, `reward-map.md` | Needs served and evidence strength on every mechanic. |
+| Prototype and validation | ACTIVE | Core; Gates 1–6 and honest HOLD. | QA module; quality-gates reference. | `test-notes.md`; `PROGRESS.md` | Prototype pass thresholds and Gate 4/6 status recorded honestly. |
+| Reuse audit | ACTIVE | Core; inspect org and workspace before specifying new systems. | GitHub org inspection; workspace package inspection. | `reuse-register.csv` | Gate 2 pass; every candidate has a decision and evidence. |
+| Technical architecture | ACTIVE | Core; Unity 6/URP 2.5D, pure-C# deterministic rules, save, CI. | Mechanics; Unity standards. | `technical-plan.md` | Technical checklist; runtime/hardware verification HOLD. |
+| Art and asset pipeline | ACTIVE | Core; 2.5D representation, art direction, asset contracts, prompts inputs. | Dimension guide; UI tokens; reward colours. | `art-assets.md`; `data/asset-register.csv` | Art checklist; contract fields non-empty; no `TEMP-ASSET` in release. |
+| QA and playtesting | ACTIVE | Core; test cases for every applicable area, playtests and evidence. | Requirements; mechanics; a11y; assets. | `test-notes.md` | Every requirement has a linked test; actual steps and expected results. |
+| Accessibility and localization | ACTIVE | Core; sound-off, reduced motion, colourblind, 150% text, English keyed launch. | UI; animation/audio; ethics. | `accessibility-localization.md` | Every A11Y item measurable with a test; audits HOLD. |
+| Ethics | ACTIVE | Always loaded; full Standard audit. | References/ethics; all features. | `ethics-audit.md` | All EQ-01–EQ-21 covered; 0 open FIX at design; RC re-audit HOLD. |
+| Game feel and reward | ACTIVE | Always loaded; feedback ladder, 5-step colour combo, reward map. | Game-feel reference; mechanics. | `reward-map.md` | Every key moment has a DM row with timing, need, evidence, reduced-motion version and colour step. |
+| Level and content design | ACTIVE | Handcrafted story Exposures and Echo Studies. | Mechanics; narrative; scene format. | `levels.md`; `data/scenes/SCN-*.json` | 12 story Exposures + 4 Echo Studies; 10 full sample scenes; validator/replay 10/10 PASS. |
+| Narrative and world | ACTIVE | Character-led mystery; The Last Exposure, The Erasure, Elias and two endings. | User brief; levels; cast and audio. | `narrative.md` | Cast want/flaw/change; every beat mapped, skippable, ≤2 short lines; mystery boxes resolved. |
+| Progression and economy | ACTIVE | Unlock schedule plus Loose Parts optional economy (comfort modules + restorations). | Mechanics; levels; narrative. | `economy.md` | Whole-game balance; zero-spend completion; 10,000-session simulator per cohort PASS. |
+| Simulation and systems | NOT APPLICABLE — the game has authored puzzle state, not a systemic simulation. Exposure timing and scene state are deterministic rules specified in `mechanics.md` and implemented as pure-C# services in `technical-plan.md`; no resource-flow, agent or physics world exists. | Rules owner: `mechanics.md`; technical owner: `technical-plan.md`. | — | No `simulation.md`; absence recorded in manifest and master. | Host scene replay validates the deterministic exposure rules. |
+| AI and procedural systems | NOT APPLICABLE — all 16 playable scenes, 40 story beats, 25 module assets and 22 world objects are handcrafted. No runtime AI, adaptive opponent, procedural generation or dynamic difficulty exists. Free Focus Assist and hints are deterministic, authored rules. | Rules owner: `mechanics.md` §7 and `levels.md` §3. | — | No `ai-procedural.md`; absence recorded in manifest and master. | Authored-solution replay covers every sample scene. |
+| Animation and audio | ACTIVE | Motion, sound and haptics are core to camera feedback, character scenes and reward feel. | Mechanics; reward map; art; accessibility. | `animation-audio.md` | 178 ANM IDs, 75 SFX bases / 146 variants, 9 MUS IDs / 14 files, 8 HAP IDs; every cue has a visual or reduced-motion substitute. |
+| Monetization and live ops | NOT APPLICABLE — premium one-time purchase (`ASM-003`, `DEC-004`); no ads, IAP, subscriptions, events, battle pass or live operations. Loose Parts are earned only in-game and never sold. | Owner: `release-legal.md` §3; `economy.md` §5. | — | No `monetization.md`; absence recorded in manifest and master. | Ethics audit rows EQ-01–EQ-05, EQ-10–EQ-15. |
+| Retention | NOT APPLICABLE — finite premium single-player story; no daily loop, streaks, notifications, timed events or push messaging. Clean stopping points live in `mechanics.md` §1 and `screens-and-ui.md`. | Owner: `mechanics.md` §1; `screens-and-ui.md` §3. | — | No `retention.md`; absence recorded in manifest and master. | Ethics audit rows EQ-06–EQ-08, EQ-17. |
+| Analytics and privacy | NOT APPLICABLE — v1.0 ships with no runtime analytics, telemetry, crash uploads, accounts, cloud saves or personal-data collection; local save only. Privacy notice and data inventory are in `release-legal.md` §5. | Owner: `release-legal.md` §5; `technical-plan.md` §4. | — | No `analytics-privacy.md`; absence recorded in manifest and master. | Ethics audit rows EQ-18, EQ-20; save/log scan tests. |
+| Release and legal | ACTIVE | Standard preset; store checklist, privacy, licences, IP, production plan, policy register. | All modules; policy register; budget assumptions. | `release-legal.md`; `registers/policy-register.md` | Standard checklist complete; legal/IP/rating sign-off HOLD. |
+| Asset prompts | ACTIVE | Mandatory for every preset; every generated asset and sourced item covered in batches. | Asset inventory; ANM; SFX/MUS; store plan. | `asset-engine.md` | Coverage audit PASS; Missing 0; prompt check failures 0; no `TEMP-ASSET` final row. |
+
+## Notes
+- Every catalog module has a status and reason; no module was silently omitted.
+- Multiplayer/network was not requested; no networking is designed in this package. If requested later, it must be `BLOCKED` until a dedicated networking design exists.
+- Combat, physics, puzzle rules and education are not separate modules; the authored photographic puzzle rules live in `mechanics.md` and `levels.md`.
+- Active deliverables: 18 active module areas map to 20 written section/data files (profile, mechanics, UI, reward, ethics, levels, narrative, economy, screens, art, animation/audio, technical, a11y, QA, release, asset-engine, manifest, progress, master, reuse). Shared always-loaded lenses are recorded in the files that apply them.

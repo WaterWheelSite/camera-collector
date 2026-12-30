@@ -1,0 +1,203 @@
+{
+  "schema": "exposure-scene/1",
+  "id": "E-02",
+  "quarter": "Q1",
+  "title": "Bakery at Half-Past",
+  "tier": "Easy",
+  "type": "story",
+  "environment": "ENV-Q1",
+  "unlock_after": "E-01",
+  "playable_seconds": [
+    1200,
+    1800
+  ],
+  "brief": "Catch three moments of the baker's morning before the last trace of the bakery fades.",
+  "fixations": [
+    {
+      "id": "FIX-E02-1",
+      "name": "Flour on the Morning Air",
+      "layer": "TIME",
+      "pair": null,
+      "condition": "backlit",
+      "min_clarity": 2,
+      "window_s": 0.5,
+      "focus": [
+        16.0,
+        2.5
+      ],
+      "spot": [
+        10.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.28,
+          "dy": 0.14
+        },
+        {
+          "dx": 0.28,
+          "dy": 0.14
+        }
+      ],
+      "recoil_id": "RC-E02-1",
+      "recoil": "A warm flurry of flour appears in the sunlit doorway; one modern delivery flyer fades from the wall.",
+      "resolves": "The doorway opens and a flour-dusted step becomes climbable.",
+      "solution": {
+        "frame": "FRM-01",
+        "lenses": [
+          "LNS-TIME"
+        ],
+        "shutter": "SHT-LEAF",
+        "film": "FILM-SILVER",
+        "filter": "FLT-AMBER",
+        "spot": [
+          10.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-E02-2",
+      "name": "Rising Loaves",
+      "layer": "TIME",
+      "pair": null,
+      "condition": "low_light",
+      "min_clarity": 3,
+      "window_s": 1.2,
+      "focus": [
+        7.0,
+        3.0
+      ],
+      "spot": [
+        3.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.26,
+          "dy": 0.08
+        },
+        {
+          "dx": 0.26,
+          "dy": 0.08
+        },
+        {
+          "dx": 0.0,
+          "dy": -0.15
+        }
+      ],
+      "recoil_id": "RC-E02-2",
+      "recoil": "Trays of unbaked loaves appear behind the window; the present display shelf loses one plastic sign.",
+      "resolves": "The window shelf lowers into a walkable bridge across the delivery alley.",
+      "solution": {
+        "frame": "FRM-01",
+        "lenses": [
+          "LNS-TIME"
+        ],
+        "shutter": "SHT-LEAF",
+        "film": "FILM-SILVER",
+        "filter": "FLT-AMBER",
+        "spot": [
+          3.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-E02-3",
+      "name": "The Baker's Handprint",
+      "layer": "TIME",
+      "pair": null,
+      "condition": "none",
+      "min_clarity": 2,
+      "window_s": 1.0,
+      "focus": [
+        22.0,
+        2.0
+      ],
+      "spot": [
+        14.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.3,
+          "dy": 0.1
+        },
+        {
+          "dx": 0.3,
+          "dy": 0.1
+        }
+      ],
+      "recoil_id": "RC-E02-3",
+      "recoil": "A flour handprint appears on the glass door; a fresh rent notice in the present fades to blank paper.",
+      "resolves": "The bakery's back door opens onto the old delivery yard.",
+      "solution": {
+        "frame": "FRM-02",
+        "lenses": [
+          "LNS-TIME"
+        ],
+        "shutter": "SHT-LONG",
+        "film": "FILM-SILVER",
+        "filter": "FLT-AMBER",
+        "spot": [
+          14.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "echo_print": {
+    "id": "ECH-E02-1",
+    "name": "The First Tray",
+    "layer": "TIME",
+    "pair": null,
+    "condition": "backlit",
+    "min_clarity": 2,
+    "window_s": 0.5,
+    "focus": [
+      25.0,
+      4.0
+    ],
+    "spot": [
+      20.0,
+      0.0
+    ],
+    "tags": [
+      {
+        "dx": -0.26,
+        "dy": 0.1
+      },
+      {
+        "dx": 0.26,
+        "dy": 0.1
+      }
+    ],
+    "reward": 6,
+    "solution": {
+      "frame": "FRM-01",
+      "lenses": [
+        "LNS-TIME"
+      ],
+      "shutter": "SHT-LEAF",
+      "film": "FILM-SILVER",
+      "filter": "FLT-AMBER",
+      "spot": [
+        20.0,
+        0.0
+      ]
+    }
+  },
+  "hints": {
+    "read": "Amber Filter adds Clarity on backlit and low-light Fixations. The floor stamp marks a longer shot.",
+    "focus": "The handprint is plain: use the Rangefinder with the Long shutter and release at 1.0 s.",
+    "plan": "Field + Time + Leaf + Silver + Amber for the first two; Rangefinder + Time + Long + Silver + Amber for the handprint."
+  },
+  "story_beats": [
+    "STB-004",
+    "STB-005",
+    "STB-006"
+  ],
+  "music": "MUS-002",
+  "ambient_sfx": "SFX-AMB-001"
+}

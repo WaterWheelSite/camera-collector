@@ -1,0 +1,203 @@
+{
+  "schema": "exposure-scene/1",
+  "id": "E-04",
+  "quarter": "Q2",
+  "title": "The Drowned Gallery",
+  "tier": "Medium",
+  "type": "story",
+  "environment": "ENV-Q2",
+  "unlock_after": "E-03",
+  "playable_seconds": [
+    1200,
+    1800
+  ],
+  "brief": "Use the Reflection lens to reveal a gallery under the water surface and the old bathhouse clock.",
+  "fixations": [
+    {
+      "id": "FIX-E04-1",
+      "name": "Sunken Gallery Door",
+      "layer": "REFLECTION",
+      "pair": null,
+      "condition": "reflection",
+      "min_clarity": 3,
+      "window_s": 0.5,
+      "focus": [
+        17.0,
+        2.0
+      ],
+      "spot": [
+        8.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.28,
+          "dy": 0.12
+        },
+        {
+          "dx": 0.28,
+          "dy": 0.12
+        }
+      ],
+      "recoil_id": "RC-E04-1",
+      "recoil": "A tiled gallery doorway appears beneath the waterline; a modern hazard notice fades to a vintage mosaic.",
+      "resolves": "The gallery door rises as a solid tiled landing across the pool.",
+      "solution": {
+        "frame": "FRM-01",
+        "lenses": [
+          "LNS-REFL"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-COLOR",
+        "filter": "FLT-CYAN",
+        "spot": [
+          8.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-E04-2",
+      "name": "The Drowned Chandelier",
+      "layer": "REFLECTION",
+      "pair": null,
+      "condition": "shimmer",
+      "min_clarity": 3,
+      "window_s": 0.5,
+      "focus": [
+        5.0,
+        3.5
+      ],
+      "spot": [
+        0.5,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.26,
+          "dy": 0.08
+        },
+        {
+          "dx": 0.26,
+          "dy": 0.08
+        },
+        {
+          "dx": 0.0,
+          "dy": -0.15
+        }
+      ],
+      "recoil_id": "RC-E04-2",
+      "recoil": "A chandelier of glass floats in the reflection; the present pool loses one ugly fluorescent tube.",
+      "resolves": "The chandelier lowers a ring of light that reveals the first gallery step.",
+      "solution": {
+        "frame": "FRM-01",
+        "lenses": [
+          "LNS-REFL"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-COLOR",
+        "filter": "FLT-CYAN",
+        "spot": [
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-E04-3",
+      "name": "The Old Bathhouse Clock",
+      "layer": "REFLECTION",
+      "pair": null,
+      "condition": "reflection",
+      "min_clarity": 4,
+      "window_s": 1.0,
+      "focus": [
+        23.0,
+        3.0
+      ],
+      "spot": [
+        14.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.3,
+          "dy": 0.1
+        },
+        {
+          "dx": 0.3,
+          "dy": 0.1
+        }
+      ],
+      "recoil_id": "RC-E04-3",
+      "recoil": "The clock shows forty years ago in the water; the present digital clock above it goes blank.",
+      "resolves": "The clock hand swings down into a bridge to the far gallery.",
+      "solution": {
+        "frame": "FRM-02",
+        "lenses": [
+          "LNS-REFL"
+        ],
+        "shutter": "SHT-LONG",
+        "film": "FILM-SILVER",
+        "filter": "FLT-CYAN",
+        "spot": [
+          14.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "echo_print": {
+    "id": "ECH-E04-1",
+    "name": "Towel Rail Reflection",
+    "layer": "REFLECTION",
+    "pair": null,
+    "condition": "backlit",
+    "min_clarity": 2,
+    "window_s": 0.5,
+    "focus": [
+      2.0,
+      4.0
+    ],
+    "spot": [
+      0.0,
+      0.0
+    ],
+    "tags": [
+      {
+        "dx": -0.24,
+        "dy": 0.08
+      },
+      {
+        "dx": 0.24,
+        "dy": 0.08
+      }
+    ],
+    "reward": 6,
+    "solution": {
+      "frame": "FRM-01",
+      "lenses": [
+        "LNS-REFL"
+      ],
+      "shutter": "SHT-FOCAL",
+      "film": "FILM-COLOR",
+      "filter": "FLT-CYAN",
+      "spot": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "hints": {
+    "read": "All three subjects are Reflection Fixations. Cyan Filter and Color Film add Clarity on shimmer.",
+    "focus": "The clock needs 4 Clarity and 1.0 s: Rangefinder, Long shutter, Silver Film and Cyan Filter.",
+    "plan": "Camera A: Field + Reflection + Focal + Color + Cyan. Camera B: Rangefinder + Reflection + Long + Silver + Cyan."
+  },
+  "story_beats": [
+    "STB-010",
+    "STB-011",
+    "STB-012"
+  ],
+  "music": "MUS-003",
+  "ambient_sfx": "SFX-AMB-002"
+}

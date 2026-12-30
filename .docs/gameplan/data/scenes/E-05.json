@@ -1,0 +1,203 @@
+{
+  "schema": "exposure-scene/1",
+  "id": "E-05",
+  "quarter": "Q2",
+  "title": "Guests in the Chlorine",
+  "tier": "Medium",
+  "type": "story",
+  "environment": "ENV-Q2",
+  "unlock_after": "E-04",
+  "playable_seconds": [
+    1200,
+    1800
+  ],
+  "brief": "Switch to the Spectral lens and photograph the forgotten guests who still sit by the empty pool.",
+  "fixations": [
+    {
+      "id": "FIX-E05-1",
+      "name": "Guest in the Deep End",
+      "layer": "SPECTRAL",
+      "pair": null,
+      "condition": "shimmer",
+      "min_clarity": 3,
+      "window_s": 0.5,
+      "focus": [
+        14.0,
+        2.5
+      ],
+      "spot": [
+        6.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.28,
+          "dy": 0.1
+        },
+        {
+          "dx": 0.28,
+          "dy": 0.1
+        }
+      ],
+      "recoil_id": "RC-E05-1",
+      "recoil": "A polite pale guest appears at the pool edge; one empty deck chair now holds a folded towel.",
+      "resolves": "The guest points to the diving board, lowering it to a walkable gangway.",
+      "solution": {
+        "frame": "FRM-02",
+        "lenses": [
+          "LNS-SPEC"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-COLOR",
+        "filter": "FLT-CYAN",
+        "spot": [
+          6.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-E05-2",
+      "name": "The Floating Towel",
+      "layer": "SPECTRAL",
+      "pair": null,
+      "condition": "reflection",
+      "min_clarity": 4,
+      "window_s": 1.0,
+      "focus": [
+        22.0,
+        2.0
+      ],
+      "spot": [
+        13.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.26,
+          "dy": 0.08
+        },
+        {
+          "dx": 0.26,
+          "dy": 0.08
+        },
+        {
+          "dx": 0.0,
+          "dy": -0.15
+        }
+      ],
+      "recoil_id": "RC-E05-2",
+      "recoil": "A spectral towel floats on the water reflection; a modern pool-depth sign fades to a painted depth mark.",
+      "resolves": "The towel settles as a stepping-stone in the shallow end.",
+      "solution": {
+        "frame": "FRM-01",
+        "lenses": [
+          "LNS-SPEC"
+        ],
+        "shutter": "SHT-LONG",
+        "film": "FILM-SILVER",
+        "filter": "FLT-CYAN",
+        "spot": [
+          13.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-E05-3",
+      "name": "Poolside Guest Book",
+      "layer": "SPECTRAL",
+      "pair": null,
+      "condition": "shimmer",
+      "min_clarity": 4,
+      "window_s": 0.5,
+      "focus": [
+        4.0,
+        3.0
+      ],
+      "spot": [
+        0.5,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.3,
+          "dy": 0.1
+        },
+        {
+          "dx": 0.3,
+          "dy": 0.1
+        }
+      ],
+      "recoil_id": "RC-E05-3",
+      "recoil": "The guest book fills with names in soft light; the present lost-property clipboard empties.",
+      "resolves": "The guest book stamps the last tile into place and wakes the Exposure Plate.",
+      "solution": {
+        "frame": "FRM-01",
+        "lenses": [
+          "LNS-SPEC"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-COLOR",
+        "filter": "FLT-CYAN",
+        "spot": [
+          0.5,
+          0.0
+        ]
+      }
+    }
+  ],
+  "echo_print": {
+    "id": "ECH-E05-1",
+    "name": "The Last Lane Float",
+    "layer": "SPECTRAL",
+    "pair": null,
+    "condition": "low_light",
+    "min_clarity": 3,
+    "window_s": 0.5,
+    "focus": [
+      28.0,
+      3.0
+    ],
+    "spot": [
+      20.0,
+      0.0
+    ],
+    "tags": [
+      {
+        "dx": -0.24,
+        "dy": 0.08
+      },
+      {
+        "dx": 0.24,
+        "dy": 0.08
+      }
+    ],
+    "reward": 6,
+    "solution": {
+      "frame": "FRM-01",
+      "lenses": [
+        "LNS-SPEC"
+      ],
+      "shutter": "SHT-FOCAL",
+      "film": "FILM-PAN",
+      "filter": "FLT-POLAR",
+      "spot": [
+        20.0,
+        0.0
+      ]
+    }
+  },
+  "hints": {
+    "read": "Spectral Fixations need the Spectral lens. Color and Cyan add Clarity on shimmer; Silver and Cyan on reflection.",
+    "focus": "The towel is far and needs 1.0 s: Field, Spectral, Long shutter, Silver and Cyan.",
+    "plan": "Rangefinder + Spectral + Focal + Color + Cyan for the guest; Field + Spectral + Long + Silver + Cyan for the towel; Field + Spectral + Focal + Color + Cyan for the book."
+  },
+  "story_beats": [
+    "STB-013",
+    "STB-014",
+    "STB-015"
+  ],
+  "music": "MUS-003",
+  "ambient_sfx": "SFX-AMB-002"
+}

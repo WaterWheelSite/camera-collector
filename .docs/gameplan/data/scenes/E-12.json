@@ -1,0 +1,207 @@
+{
+  "schema": "exposure-scene/1",
+  "id": "E-12",
+  "quarter": "Q4",
+  "title": "The Last Exposure",
+  "tier": "Expert",
+  "type": "story",
+  "environment": "ENV-Q4",
+  "unlock_after": "E-11",
+  "playable_seconds": [
+    2100,
+    2700
+  ],
+  "brief": "Build the First Camera, align the Afterimage and Small Visitors, then expose Elias's Last Frame.",
+  "fixations": [
+    {
+      "id": "FIX-E12-1",
+      "name": "The Departure Board",
+      "layer": "MOTION",
+      "pair": "AFTERIMAGE",
+      "condition": "motion",
+      "min_clarity": 4,
+      "window_s": 1.0,
+      "focus": [
+        13.0,
+        3.0
+      ],
+      "spot": [
+        3.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.28,
+          "dy": 0.12
+        },
+        {
+          "dx": 0.28,
+          "dy": 0.12
+        },
+        {
+          "dx": 0.0,
+          "dy": -0.16
+        }
+      ],
+      "recoil_id": "RC-E12-1",
+      "recoil": "The board fills with departed trains and one line reading NINE; the present blank board lights warm.",
+      "resolves": "A phantom platform bridge appears beneath the board.",
+      "solution": {
+        "frame": "FRM-03",
+        "lenses": [
+          "LNS-TIME",
+          "LNS-MOTION"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-PAN",
+        "filter": "FLT-POLAR",
+        "spot": [
+          3.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-E12-2",
+      "name": "The Station Model",
+      "layer": "SPECTRAL",
+      "pair": "SMALL_VISITORS",
+      "condition": "shimmer",
+      "min_clarity": 4,
+      "window_s": 1.0,
+      "focus": [
+        23.0,
+        2.5
+      ],
+      "spot": [
+        15.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.26,
+          "dy": 0.08
+        },
+        {
+          "dx": 0.26,
+          "dy": 0.08
+        },
+        {
+          "dx": 0.0,
+          "dy": -0.15
+        }
+      ],
+      "recoil_id": "RC-E12-2",
+      "recoil": "The ticket-office model comes alive with tiny commuters; a present lost-property box empties.",
+      "resolves": "The model's tiny signal tower releases the platform gate.",
+      "solution": {
+        "frame": "FRM-03",
+        "lenses": [
+          "LNS-SPEC",
+          "LNS-MACRO"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-COLOR",
+        "filter": "FLT-CYAN",
+        "spot": [
+          15.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-E12-3",
+      "name": "Elias's Last Frame",
+      "layer": "LAST",
+      "pair": null,
+      "condition": "none",
+      "min_clarity": 6,
+      "window_s": 0.6,
+      "focus": [
+        30.0,
+        3.0
+      ],
+      "spot": [
+        17.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.28,
+          "dy": 0.1
+        },
+        {
+          "dx": 0.0,
+          "dy": -0.14
+        },
+        {
+          "dx": 0.28,
+          "dy": 0.1
+        }
+      ],
+      "recoil_id": "RC-E12-3",
+      "recoil": "The stopped station clock moves to the present time; one clear print of Elias hangs in the workshop.",
+      "resolves": "The First Camera prints the truth behind the station and opens the Finale Choice.",
+      "solution": {
+        "first": true,
+        "spot": [
+          17.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "echo_print": {
+    "id": "ECH-E12-1",
+    "name": "The Last Timetable",
+    "layer": "REFLECTION",
+    "pair": null,
+    "condition": "reflection",
+    "min_clarity": 3,
+    "window_s": 0.5,
+    "focus": [
+      7.0,
+      4.0
+    ],
+    "spot": [
+      1.0,
+      0.0
+    ],
+    "tags": [
+      {
+        "dx": -0.24,
+        "dy": 0.08
+      },
+      {
+        "dx": 0.24,
+        "dy": 0.08
+      }
+    ],
+    "reward": 6,
+    "solution": {
+      "frame": "FRM-02",
+      "lenses": [
+        "LNS-REFL"
+      ],
+      "shutter": "SHT-FOCAL",
+      "film": "FILM-SILVER",
+      "filter": "FLT-CYAN",
+      "spot": [
+        1.0,
+        0.0
+      ]
+    }
+  },
+  "hints": {
+    "read": "The First Camera blueprint is on the bench. The first two Fixations still use spliced pairs you already own.",
+    "focus": "For the Last Frame, open the bench, build the First Camera and choose it for Camera A before entering the platform.",
+    "plan": "Studio + Time/Motion + Focal + Pan + Polar for the board; Studio + Spectral/Macro + Focal + Color + Cyan for the model; then switch to the First Camera and frame the three tags within 0.6 s."
+  },
+  "story_beats": [
+    "STB-034",
+    "STB-035",
+    "STB-036"
+  ],
+  "music": "MUS-005",
+  "ambient_sfx": "SFX-AMB-004"
+}

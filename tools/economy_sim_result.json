@@ -1,0 +1,194 @@
+{
+  "simulator": "Camera Collector Loose Parts economy",
+  "date": "2026-12-30",
+  "preset": "Standard",
+  "runs_per_cohort": 10000,
+  "cohort_count": 3,
+  "max_earn": 480,
+  "total_sinks": 480,
+  "guaranteed_story_earn": 348,
+  "optional_max": 132,
+  "catalog": [
+    {
+      "item_id": "MOD-01",
+      "kind": "module",
+      "cost": 45
+    },
+    {
+      "item_id": "MOD-02",
+      "kind": "module",
+      "cost": 45
+    },
+    {
+      "item_id": "MOD-03",
+      "kind": "module",
+      "cost": 45
+    },
+    {
+      "item_id": "MOD-04",
+      "kind": "module",
+      "cost": 45
+    },
+    {
+      "item_id": "COS-01",
+      "kind": "cosmetic",
+      "cost": 50
+    },
+    {
+      "item_id": "COS-02",
+      "kind": "cosmetic",
+      "cost": 50
+    },
+    {
+      "item_id": "COS-03",
+      "kind": "cosmetic",
+      "cost": 50
+    },
+    {
+      "item_id": "COS-04",
+      "kind": "cosmetic",
+      "cost": 50
+    },
+    {
+      "item_id": "COS-05",
+      "kind": "cosmetic",
+      "cost": 50
+    },
+    {
+      "item_id": "COS-06",
+      "kind": "cosmetic",
+      "cost": 50
+    }
+  ],
+  "cohorts": {
+    "saver": {
+      "cohort": "saver",
+      "runs": 10000,
+      "seed": 20261230,
+      "parameters": {
+        "p_echo": 0.3,
+        "p_study": 0.5,
+        "buys": false
+      },
+      "story_completion_rate": 1.0,
+      "negative_balance_runs": 0,
+      "blocked_story_runs": 0,
+      "ending_balance": {
+        "min": 348,
+        "median": 399.0,
+        "max": 462
+      },
+      "spent": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "items_owned": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0,
+        "catalog": 10
+      },
+      "echo_prints": {
+        "min": 0,
+        "median": 4.0,
+        "max": 10
+      },
+      "studies": {
+        "min": 0,
+        "median": 2.0,
+        "max": 4
+      }
+    },
+    "comfort-first": {
+      "cohort": "comfort-first",
+      "runs": 10000,
+      "seed": 20261231,
+      "parameters": {
+        "p_echo": 0.65,
+        "p_study": 0.7,
+        "buys": true
+      },
+      "story_completion_rate": 1.0,
+      "negative_balance_runs": 0,
+      "blocked_story_runs": 0,
+      "ending_balance": {
+        "min": 0,
+        "median": 23.0,
+        "max": 49
+      },
+      "spent": {
+        "min": 330,
+        "median": 430.0,
+        "max": 480
+      },
+      "items_owned": {
+        "min": 7,
+        "median": 9.0,
+        "max": 10,
+        "catalog": 10
+      },
+      "echo_prints": {
+        "min": 1,
+        "median": 8.0,
+        "max": 12
+      },
+      "studies": {
+        "min": 0,
+        "median": 3.0,
+        "max": 4
+      }
+    },
+    "collector": {
+      "cohort": "collector",
+      "runs": 10000,
+      "seed": 20261232,
+      "parameters": {
+        "p_echo": 1.0,
+        "p_study": 1.0,
+        "buys": true
+      },
+      "story_completion_rate": 1.0,
+      "negative_balance_runs": 0,
+      "blocked_story_runs": 0,
+      "ending_balance": {
+        "min": 0,
+        "median": 0.0,
+        "max": 0
+      },
+      "spent": {
+        "min": 480,
+        "median": 480.0,
+        "max": 480
+      },
+      "items_owned": {
+        "min": 10,
+        "median": 10.0,
+        "max": 10,
+        "catalog": 10
+      },
+      "echo_prints": {
+        "min": 12,
+        "median": 12.0,
+        "max": 12
+      },
+      "studies": {
+        "min": 4,
+        "median": 4.0,
+        "max": 4
+      }
+    }
+  },
+  "checks": {
+    "max_earn_equals_sinks": true,
+    "no_negative_balances": true,
+    "story_completion_100pct": true,
+    "zero_blocked_story_runs": true,
+    "collector_buys_catalog": true,
+    "collector_ends_at_zero": true,
+    "saver_spends_zero": true,
+    "saver_guaranteed_min": true
+  },
+  "result": "PASS",
+  "limits": "A host-side deterministic ledger simulation over authored reward and price tables; it does not replace Unity EditMode ledger tests or human pacing review."
+}

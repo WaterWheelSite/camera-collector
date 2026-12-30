@@ -1,0 +1,204 @@
+{
+  "schema": "exposure-scene/1",
+  "id": "E-09",
+  "quarter": "Q3",
+  "title": "The Grand Escapement",
+  "tier": "Expert",
+  "type": "story",
+  "environment": "ENV-Q3",
+  "unlock_after": "E-08",
+  "playable_seconds": [
+    1800,
+    2400
+  ],
+  "brief": "Splice Macro and Motion to photograph the stuck escapement, then free the First Camera's crystal.",
+  "fixations": [
+    {
+      "id": "FIX-E09-1",
+      "name": "The Grand Escapement",
+      "layer": "MOTION",
+      "pair": "TICK_TOCK",
+      "condition": "motion",
+      "min_clarity": 4,
+      "window_s": 1.0,
+      "focus": [
+        15.0,
+        3.0
+      ],
+      "spot": [
+        6.5,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.28,
+          "dy": 0.12
+        },
+        {
+          "dx": 0.28,
+          "dy": 0.12
+        },
+        {
+          "dx": 0.0,
+          "dy": -0.16
+        }
+      ],
+      "recoil_id": "RC-E09-1",
+      "recoil": "The great wheel turns one tooth; the present boiler loses its long-stuck pressure needle.",
+      "resolves": "The wheel becomes a rotating platform Nico can ride to the crystal chamber.",
+      "solution": {
+        "frame": "FRM-03",
+        "lenses": [
+          "LNS-MACRO",
+          "LNS-MOTION"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-PAN",
+        "filter": "FLT-POLAR",
+        "spot": [
+          6.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-E09-2",
+      "name": "The Tiny Bellows Workshop",
+      "layer": "MACRO",
+      "pair": null,
+      "condition": "tiny",
+      "min_clarity": 4,
+      "window_s": 1.0,
+      "focus": [
+        24.0,
+        2.0
+      ],
+      "spot": [
+        16.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.26,
+          "dy": 0.08
+        },
+        {
+          "dx": 0.26,
+          "dy": 0.08
+        }
+      ],
+      "recoil_id": "RC-E09-2",
+      "recoil": "Tiny bellows breathe and glow; the present hissing pipe is wrapped in brass banding.",
+      "resolves": "The bellows blow open the crystal-chamber screen.",
+      "solution": {
+        "frame": "FRM-03",
+        "lenses": [
+          "LNS-MACRO"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-ORTHO",
+        "filter": "FLT-NEUTRAL",
+        "spot": [
+          16.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-E09-3",
+      "name": "The Escapement Flywheel",
+      "layer": "MOTION",
+      "pair": null,
+      "condition": "motion",
+      "min_clarity": 4,
+      "window_s": 0.9,
+      "focus": [
+        6.0,
+        3.0
+      ],
+      "spot": [
+        0.5,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.3,
+          "dy": 0.1
+        },
+        {
+          "dx": 0.3,
+          "dy": 0.1
+        }
+      ],
+      "recoil_id": "RC-E09-3",
+      "recoil": "The flywheel's afterimage shows its whole turn; the present stuck bolt now glows warm.",
+      "resolves": "The First Camera crystal drops into Nico's satchel and the Exposure Plate wakes.",
+      "solution": {
+        "frame": "FRM-03",
+        "lenses": [
+          "LNS-MOTION"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-PAN",
+        "filter": "FLT-POLAR",
+        "spot": [
+          0.5,
+          0.0
+        ]
+      }
+    }
+  ],
+  "echo_print": {
+    "id": "ECH-E09-1",
+    "name": "A Second in a Bottle",
+    "layer": "MOTION",
+    "pair": null,
+    "condition": "motion",
+    "min_clarity": 3,
+    "window_s": 0.5,
+    "focus": [
+      29.0,
+      3.0
+    ],
+    "spot": [
+      22.0,
+      0.0
+    ],
+    "tags": [
+      {
+        "dx": -0.24,
+        "dy": 0.08
+      },
+      {
+        "dx": 0.24,
+        "dy": 0.08
+      }
+    ],
+    "reward": 6,
+    "solution": {
+      "frame": "FRM-02",
+      "lenses": [
+        "LNS-MOTION"
+      ],
+      "shutter": "SHT-FOCAL",
+      "film": "FILM-PAN",
+      "filter": "FLT-POLAR",
+      "spot": [
+        22.0,
+        0.0
+      ]
+    }
+  },
+  "hints": {
+    "read": "Tick-Tock is Macro + Motion. It loses 1 Reach and 1 Clarity, adds 0.1 s, so Studio View and Focal are a strong base.",
+    "focus": "The escapement is 8.7 m away and needs 4 Clarity in 1.0 s: Studio + Tick-Tock + Focal + Pan + Polar.",
+    "plan": "Studio + Tick-Tock + Focal + Pan + Polar for the escapement; Studio + Macro + Focal + Ortho + Neutral for the tiny workshop; Studio + Motion + Focal + Pan + Polar for the flywheel."
+  },
+  "story_beats": [
+    "STB-025",
+    "STB-026",
+    "STB-027"
+  ],
+  "music": "MUS-004",
+  "ambient_sfx": "SFX-AMB-003"
+}

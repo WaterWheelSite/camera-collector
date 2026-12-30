@@ -1,0 +1,209 @@
+{
+  "schema": "exposure-scene/1",
+  "id": "E-06",
+  "quarter": "Q2",
+  "title": "Mirror Bath",
+  "tier": "Hard",
+  "type": "story",
+  "environment": "ENV-Q2",
+  "unlock_after": "E-05",
+  "playable_seconds": [
+    1500,
+    2100
+  ],
+  "brief": "Splice Time and Reflection to align two bathhouses, then use a second camera for the old entrance.",
+  "fixations": [
+    {
+      "id": "FIX-E06-1",
+      "name": "Mirror Bath: Then and Here",
+      "layer": "REFLECTION",
+      "pair": "THEN_HERE",
+      "condition": "reflection",
+      "min_clarity": 4,
+      "window_s": 1.0,
+      "focus": [
+        21.0,
+        3.0
+      ],
+      "spot": [
+        8.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.28,
+          "dy": 0.12
+        },
+        {
+          "dx": 0.28,
+          "dy": 0.12
+        },
+        {
+          "dx": 0.0,
+          "dy": -0.16
+        }
+      ],
+      "recoil_id": "RC-E06-1",
+      "recoil": "The pool reflection permanently shows the old bathhouse roof; a modern skylight tint fades.",
+      "resolves": "The aligned reflection becomes a walkable glass bridge to the far side.",
+      "solution": {
+        "frame": "FRM-03",
+        "lenses": [
+          "LNS-TIME",
+          "LNS-REFL"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-SILVER",
+        "filter": "FLT-CYAN",
+        "spot": [
+          8.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-E06-2",
+      "name": "The Reflector Lamp",
+      "layer": "REFLECTION",
+      "pair": null,
+      "condition": "reflection",
+      "min_clarity": 3,
+      "window_s": 0.5,
+      "focus": [
+        10.0,
+        3.5
+      ],
+      "spot": [
+        3.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.26,
+          "dy": 0.08
+        },
+        {
+          "dx": 0.26,
+          "dy": 0.08
+        },
+        {
+          "dx": 0.0,
+          "dy": -0.15
+        }
+      ],
+      "recoil_id": "RC-E06-2",
+      "recoil": "A brass reflector lamp relights; the present harsh floodlight above it softens.",
+      "resolves": "The lamp tilts its beam toward the old entrance.",
+      "solution": {
+        "frame": "FRM-01",
+        "lenses": [
+          "LNS-REFL"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-SILVER",
+        "filter": "FLT-CYAN",
+        "spot": [
+          3.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-E06-3",
+      "name": "The Old Bathhouse Door",
+      "layer": "TIME",
+      "pair": null,
+      "condition": "low_light",
+      "min_clarity": 2,
+      "window_s": 0.5,
+      "focus": [
+        27.0,
+        2.0
+      ],
+      "spot": [
+        20.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.3,
+          "dy": 0.1
+        },
+        {
+          "dx": 0.3,
+          "dy": 0.1
+        }
+      ],
+      "recoil_id": "RC-E06-3",
+      "recoil": "The old bathhouse door opens in the present wall; a vending machine in front of it fades away.",
+      "resolves": "The doorway becomes the route to the Pocket Foundry.",
+      "solution": {
+        "frame": "FRM-02",
+        "lenses": [
+          "LNS-TIME"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-SILVER",
+        "filter": "FLT-AMBER",
+        "spot": [
+          20.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "echo_print": {
+    "id": "ECH-E06-1",
+    "name": "Two Roofs, One Puddle",
+    "layer": "REFLECTION",
+    "pair": "THEN_HERE",
+    "condition": "reflection",
+    "min_clarity": 4,
+    "window_s": 0.9,
+    "focus": [
+      2.0,
+      4.0
+    ],
+    "spot": [
+      0.0,
+      0.0
+    ],
+    "tags": [
+      {
+        "dx": -0.24,
+        "dy": 0.08
+      },
+      {
+        "dx": 0.24,
+        "dy": 0.08
+      }
+    ],
+    "reward": 6,
+    "solution": {
+      "frame": "FRM-03",
+      "lenses": [
+        "LNS-TIME",
+        "LNS-REFL"
+      ],
+      "shutter": "SHT-FOCAL",
+      "film": "FILM-SILVER",
+      "filter": "FLT-CYAN",
+      "spot": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "hints": {
+    "read": "A spliced pair takes one Clarity and 0.1 s more; Studio View adds +4 Reach and +2 Clarity but +0.3 s.",
+    "focus": "The Mirror Bath needs Then/Here, 4 Clarity and 1.0 s; the Studio View frame just fits.",
+    "plan": "Studio + Time/Reflection + Focal + Silver + Cyan for the Mirror Bath; Field + Reflection + Focal + Silver + Cyan for the lamp; Camera B Rangefinder + Time + Focal + Silver + Amber for the door."
+  },
+  "story_beats": [
+    "STB-016",
+    "STB-017",
+    "STB-018"
+  ],
+  "music": "MUS-003",
+  "ambient_sfx": "SFX-AMB-002"
+}

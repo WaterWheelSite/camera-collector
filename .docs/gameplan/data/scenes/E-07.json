@@ -1,0 +1,203 @@
+{
+  "schema": "exposure-scene/1",
+  "id": "E-07",
+  "quarter": "Q3",
+  "title": "The Sixty-Second City",
+  "tier": "Easy",
+  "type": "story",
+  "environment": "ENV-Q3",
+  "unlock_after": "E-06",
+  "playable_seconds": [
+    1200,
+    1800
+  ],
+  "brief": "Use the Macro lens to photograph the tiny gatehouse, roofs and clock-tower stair inside the boiler.",
+  "fixations": [
+    {
+      "id": "FIX-E07-1",
+      "name": "The Tiny Gatehouse",
+      "layer": "MACRO",
+      "pair": null,
+      "condition": "tiny",
+      "min_clarity": 2,
+      "window_s": 0.5,
+      "focus": [
+        9.0,
+        3.0
+      ],
+      "spot": [
+        3.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.28,
+          "dy": 0.1
+        },
+        {
+          "dx": 0.28,
+          "dy": 0.1
+        }
+      ],
+      "recoil_id": "RC-E07-1",
+      "recoil": "The gatehouse becomes brass-roofed and complete; a rusted bolt at full scale gains tiny tiles.",
+      "resolves": "The gatehouse gate opens onto the boiler-top walkway.",
+      "solution": {
+        "frame": "FRM-02",
+        "lenses": [
+          "LNS-MACRO"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-ORTHO",
+        "filter": "FLT-NEUTRAL",
+        "spot": [
+          3.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-E07-2",
+      "name": "The Rooftop Laundry",
+      "layer": "MACRO",
+      "pair": null,
+      "condition": "tiny",
+      "min_clarity": 3,
+      "window_s": 1.0,
+      "focus": [
+        17.0,
+        4.0
+      ],
+      "spot": [
+        10.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.26,
+          "dy": 0.08
+        },
+        {
+          "dx": 0.26,
+          "dy": 0.08
+        },
+        {
+          "dx": 0.0,
+          "dy": -0.15
+        }
+      ],
+      "recoil_id": "RC-E07-2",
+      "recoil": "Golden clotheslines appear between tiny towers; a modern loose cable at full scale vanishes.",
+      "resolves": "One clothesline unfurls into a rope bridge to the clock-tower stair.",
+      "solution": {
+        "frame": "FRM-03",
+        "lenses": [
+          "LNS-MACRO"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-ORTHO",
+        "filter": "FLT-NEUTRAL",
+        "spot": [
+          10.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-E07-3",
+      "name": "The Clock-Tower Stair",
+      "layer": "MACRO",
+      "pair": null,
+      "condition": "tiny",
+      "min_clarity": 4,
+      "window_s": 1.0,
+      "focus": [
+        27.0,
+        2.0
+      ],
+      "spot": [
+        19.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.28,
+          "dy": 0.1
+        },
+        {
+          "dx": 0.28,
+          "dy": 0.1
+        }
+      ],
+      "recoil_id": "RC-E07-3",
+      "recoil": "The tiny clock-tower stair spirals out of the boiler pipe; the housing's warning label fades.",
+      "resolves": "The stair becomes climbable to the next district lift.",
+      "solution": {
+        "frame": "FRM-03",
+        "lenses": [
+          "LNS-MACRO"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-ORTHO",
+        "filter": "FLT-NEUTRAL",
+        "spot": [
+          19.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "echo_print": {
+    "id": "ECH-E07-1",
+    "name": "A Window With Curtains",
+    "layer": "MACRO",
+    "pair": null,
+    "condition": "tiny",
+    "min_clarity": 1,
+    "window_s": 0.4,
+    "focus": [
+      2.0,
+      4.0
+    ],
+    "spot": [
+      0.0,
+      0.0
+    ],
+    "tags": [
+      {
+        "dx": -0.24,
+        "dy": 0.08
+      },
+      {
+        "dx": 0.24,
+        "dy": 0.08
+      }
+    ],
+    "reward": 6,
+    "solution": {
+      "frame": "FRM-02",
+      "lenses": [
+        "LNS-MACRO"
+      ],
+      "shutter": "SHT-LEAF",
+      "film": "FILM-ORTHO",
+      "filter": "FLT-NEUTRAL",
+      "spot": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "hints": {
+    "read": "Macro has short Reach (6 m), so the Rangefinder and Studio View help. Ortho Film adds Clarity on tiny subjects.",
+    "focus": "The roofs and stair are far: Studio View + Macro + Focal + Ortho gives 10 m Reach and 4 Clarity in 0.8 s.",
+    "plan": "Rangefinder + Macro + Focal + Ortho + Neutral for the gatehouse; Studio + Macro + Focal + Ortho + Neutral for the roofs and stair."
+  },
+  "story_beats": [
+    "STB-019",
+    "STB-020",
+    "STB-021"
+  ],
+  "music": "MUS-004",
+  "ambient_sfx": "SFX-AMB-003"
+}

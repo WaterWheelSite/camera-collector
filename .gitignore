@@ -1,0 +1,33 @@
+# Local tooling / IDE (not part of the design package)
+.claude/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# Future Unity project folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Bb]uild/
+[Bb]uilds/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+
+# Local secrets and temporary files
+.env
+*.tmp
+
+# Python tooling
+__pycache__/
+*.pyc

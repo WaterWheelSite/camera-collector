@@ -1,0 +1,49 @@
+[PASS] E-01.json
+   FIX-E01-1: KEEPER — d=3.74m reach=12.0m clarity=2 (has 2) time=0.40s window=1.50s
+   FIX-E01-2: KEEPER — d=2.50m reach=12.0m clarity=2 (has 2) time=0.40s window=1.20s
+   FIX-E01-3: KEEPER — d=3.61m reach=12.0m clarity=2 (has 2) time=0.40s window=1.00s
+   ECH-E01-1: KEEPER Echo Print
+[PASS] E-02.json
+   FIX-E02-1: KEEPER — d=6.18m reach=12.0m clarity=2 (has 2) time=0.40s window=0.50s
+   FIX-E02-2: KEEPER — d=4.39m reach=12.0m clarity=3 (has 3) time=0.40s window=1.20s
+   FIX-E02-3: KEEPER — d=8.09m reach=14.0m clarity=2 (has 2) time=0.90s window=1.00s
+   ECH-E02-1: KEEPER Echo Print
+[PASS] E-04.json
+   FIX-E04-1: KEEPER — d=9.08m reach=11.0m clarity=3 (has 3) time=0.50s window=0.50s
+   FIX-E04-2: KEEPER — d=4.97m reach=11.0m clarity=3 (has 4) time=0.50s window=0.50s
+   FIX-E04-3: KEEPER — d=9.18m reach=13.0m clarity=4 (has 4) time=0.90s window=1.00s
+   ECH-E04-1: KEEPER Echo Print
+[PASS] E-05.json
+   FIX-E05-1: KEEPER — d=8.14m reach=12.0m clarity=3 (has 3) time=0.40s window=0.50s
+   FIX-E05-2: KEEPER — d=9.08m reach=10.0m clarity=4 (has 5) time=1.00s window=1.00s
+   FIX-E05-3: KEEPER — d=3.94m reach=10.0m clarity=4 (has 4) time=0.50s window=0.50s
+   ECH-E05-1: KEEPER Echo Print
+[PASS] E-06.json
+   FIX-E06-1: KEEPER — d=13.12m reach=14.0m clarity=4 (has 4) time=0.90s window=1.00s
+   FIX-E06-2: KEEPER — d=7.31m reach=11.0m clarity=3 (has 4) time=0.50s window=0.50s
+   FIX-E06-3: KEEPER — d=7.10m reach=14.0m clarity=2 (has 3) time=0.40s window=0.50s
+   ECH-E06-1: KEEPER Echo Print
+[PASS] E-07.json
+   FIX-E07-1: KEEPER — d=6.26m reach=8.0m clarity=2 (has 2) time=0.40s window=0.50s
+   FIX-E07-2: KEEPER — d=7.40m reach=10.0m clarity=3 (has 4) time=0.80s window=1.00s
+   FIX-E07-3: KEEPER — d=8.09m reach=10.0m clarity=4 (has 4) time=0.80s window=1.00s
+   ECH-E07-1: KEEPER Echo Print
+[PASS] E-09.json
+   FIX-E09-1: KEEPER — d=8.69m reach=9.0m clarity=4 (has 4) time=0.90s window=1.00s
+   FIX-E09-2: KEEPER — d=8.09m reach=10.0m clarity=4 (has 4) time=0.80s window=1.00s
+   FIX-E09-3: KEEPER — d=5.79m reach=13.0m clarity=4 (has 5) time=0.80s window=0.90s
+   ECH-E09-1: KEEPER Echo Print
+[PASS] E-12.json
+   FIX-E12-1: KEEPER — d=10.16m reach=12.0m clarity=4 (has 4) time=0.90s window=1.00s
+   FIX-E12-2: KEEPER — d=8.14m reach=9.0m clarity=4 (has 4) time=0.90s window=1.00s
+   FIX-E12-3: KEEPER — d=13.12m reach=18.0m clarity=6 (has 6) time=0.50s window=0.60s
+   ECH-E12-1: KEEPER Echo Print
+[PASS] X-01.json
+   FIX-X01-1: KEEPER — d=7.31m reach=14.0m clarity=3 (has 4) time=0.90s window=1.00s
+   FIX-X01-2: KEEPER — d=7.16m reach=12.0m clarity=2 (has 2) time=0.40s window=0.50s
+[PASS] X-02.json
+   FIX-X02-1: KEEPER — d=7.23m reach=11.0m clarity=4 (has 4) time=0.50s window=0.50s
+   FIX-X02-2: KEEPER — d=12.13m reach=14.0m clarity=4 (has 4) time=0.90s window=1.00s
+   FIX-X02-3: KEEPER — d=7.10m reach=10.0m clarity=3 (has 4) time=0.80s window=0.90s
+
+Scenes: 10/10 PASS; negative fixtures: PASS; errors: 0

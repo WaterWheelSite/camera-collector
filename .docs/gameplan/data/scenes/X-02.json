@@ -1,0 +1,160 @@
+{
+  "schema": "exposure-scene/1",
+  "id": "X-02",
+  "quarter": "Q2",
+  "title": "Bathhouse Echo",
+  "tier": "Bonus",
+  "type": "bonus",
+  "environment": "ENV-Q2",
+  "unlock_after": "E-06",
+  "playable_seconds": [
+    1500,
+    2100
+  ],
+  "brief": "A spectacle study: stage three vivid prints as the old bathhouse sings back to you.",
+  "fixations": [
+    {
+      "id": "FIX-X02-1",
+      "name": "The Mirror Ballet",
+      "layer": "REFLECTION",
+      "pair": null,
+      "condition": "reflection",
+      "min_clarity": 4,
+      "window_s": 0.5,
+      "focus": [
+        10.0,
+        3.0
+      ],
+      "spot": [
+        3.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.28,
+          "dy": 0.1
+        },
+        {
+          "dx": 0.28,
+          "dy": 0.1
+        }
+      ],
+      "recoil_id": "RC-X02-1",
+      "recoil": "Dancers made of reflected light cross the pool; the present pool lights warm for one minute.",
+      "resolves": "Their reflection forms a viewing arch and adds a spectacle print to the Album.",
+      "solution": {
+        "frame": "FRM-01",
+        "lenses": [
+          "LNS-REFL"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-SILVER",
+        "filter": "FLT-CYAN",
+        "spot": [
+          3.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-X02-2",
+      "name": "The Vanishing Choir",
+      "layer": "REFLECTION",
+      "pair": "THEN_HERE",
+      "condition": "shimmer",
+      "min_clarity": 4,
+      "window_s": 1.0,
+      "focus": [
+        20.0,
+        3.0
+      ],
+      "spot": [
+        8.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.26,
+          "dy": 0.08
+        },
+        {
+          "dx": 0.26,
+          "dy": 0.08
+        },
+        {
+          "dx": 0.0,
+          "dy": -0.15
+        }
+      ],
+      "recoil_id": "RC-X02-2",
+      "recoil": "A choir appears in the reflection of the old gallery; the present fire-exit sign softens into a lantern.",
+      "resolves": "The choir's last note raises the gallery floor into a stage.",
+      "solution": {
+        "frame": "FRM-03",
+        "lenses": [
+          "LNS-TIME",
+          "LNS-REFL"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-COLOR",
+        "filter": "FLT-CYAN",
+        "spot": [
+          8.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-X02-3",
+      "name": "The Golden Drain",
+      "layer": "MACRO",
+      "pair": null,
+      "condition": "tiny",
+      "min_clarity": 3,
+      "window_s": 0.9,
+      "focus": [
+        26.0,
+        2.0
+      ],
+      "spot": [
+        19.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.28,
+          "dy": 0.1
+        },
+        {
+          "dx": 0.28,
+          "dy": 0.1
+        }
+      ],
+      "recoil_id": "RC-X02-3",
+      "recoil": "A tiny golden drain-city glitters at the bathhouse outflow; one present plastic grate turns to brass.",
+      "resolves": "The drain-city lights the finale of the spectacle print; the study can be sealed.",
+      "solution": {
+        "frame": "FRM-03",
+        "lenses": [
+          "LNS-MACRO"
+        ],
+        "shutter": "SHT-FOCAL",
+        "film": "FILM-ORTHO",
+        "filter": "FLT-NEUTRAL",
+        "spot": [
+          19.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "echo_print": null,
+  "hints": {
+    "read": "Bonus study: three flexible conditions, generous windows and no fail state. The drain uses the Macro lens found after E-06.",
+    "focus": "The choir needs Then/Here and 1.0 s; the drain needs 0.9 s with Studio View.",
+    "plan": "Field + Reflection + Focal + Silver + Cyan; Studio + Time/Reflection + Focal + Color + Cyan; Studio + Macro + Focal + Ortho + Neutral."
+  },
+  "story_beats": [],
+  "music": "MUS-003",
+  "ambient_sfx": "SFX-AMB-002"
+}

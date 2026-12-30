@@ -1,0 +1,112 @@
+{
+  "schema": "exposure-scene/1",
+  "id": "X-01",
+  "quarter": "Q1",
+  "title": "Pigeon Post",
+  "tier": "Relax",
+  "type": "relax",
+  "environment": "ENV-Q1",
+  "unlock_after": "E-02",
+  "playable_seconds": [
+    900,
+    1500
+  ],
+  "brief": "A no-fail rooftop study: photograph the pigeon loft and the forgotten postmark at your own pace.",
+  "fixations": [
+    {
+      "id": "FIX-X01-1",
+      "name": "The Rooftop Loft",
+      "layer": "TIME",
+      "pair": null,
+      "condition": "low_light",
+      "min_clarity": 3,
+      "window_s": 1.0,
+      "focus": [
+        12.0,
+        3.5
+      ],
+      "spot": [
+        5.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.28,
+          "dy": 0.1
+        },
+        {
+          "dx": 0.28,
+          "dy": 0.1
+        }
+      ],
+      "recoil_id": "RC-X01-1",
+      "recoil": "A weathered pigeon loft appears on the roof; one present satellite dish fades into a weathervane.",
+      "resolves": "The loft ledge becomes a viewing perch; the optional print is added to the Album.",
+      "solution": {
+        "frame": "FRM-02",
+        "lenses": [
+          "LNS-TIME"
+        ],
+        "shutter": "SHT-LONG",
+        "film": "FILM-SILVER",
+        "filter": "FLT-AMBER",
+        "spot": [
+          5.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "id": "FIX-X01-2",
+      "name": "The Forgotten Postmark",
+      "layer": "TIME",
+      "pair": null,
+      "condition": "backlit",
+      "min_clarity": 2,
+      "window_s": 0.5,
+      "focus": [
+        22.0,
+        2.5
+      ],
+      "spot": [
+        15.0,
+        0.0
+      ],
+      "tags": [
+        {
+          "dx": -0.26,
+          "dy": 0.08
+        },
+        {
+          "dx": 0.26,
+          "dy": 0.08
+        }
+      ],
+      "recoil_id": "RC-X01-2",
+      "recoil": "A hand-painted postmark blooms on the wall; a modern sticker on the same brick fades away.",
+      "resolves": "The postmark completes the study print; no gate is required.",
+      "solution": {
+        "frame": "FRM-01",
+        "lenses": [
+          "LNS-TIME"
+        ],
+        "shutter": "SHT-LEAF",
+        "film": "FILM-SILVER",
+        "filter": "FLT-AMBER",
+        "spot": [
+          15.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "echo_print": null,
+  "hints": {
+    "read": "Nothing in this study can block you. Both subjects are Time Fixations on Lantern Row rooftops.",
+    "focus": "The loft takes 0.9 s with the Long shutter, so frame it from the painted mark below.",
+    "plan": "Rangefinder + Time + Long + Silver + Amber for the loft; Field + Time + Leaf + Silver + Amber for the postmark."
+  },
+  "story_beats": [],
+  "music": "MUS-002",
+  "ambient_sfx": "SFX-AMB-001"
+}
